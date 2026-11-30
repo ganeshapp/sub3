@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1">
+ <trk>
+  <name>Elizovskiy Russia</name>
+  <trkseg>
+   <trkpt lat="53.469107" lon="157.580953"/>
+   <trkpt lat="53.469204" lon="157.581017"/>
+   <trkpt lat="53.469469" lon="157.581193"/>
+   <trkpt lat="53.469731" lon="157.581341"/>
+   <trkpt lat="53.470061" lon="157.581503"/>
+   <trkpt lat="53.480403" lon="157.585883"/>
+   <trkpt lat="53.488084" lon="157.589099"/>
+   <trkpt lat="53.488504" lon="157.589275"/>
+   <trkpt lat="53.489373" lon="157.589638"/>
+   <trkpt lat="53.513226" lon="157.599628"/>
+   <trkpt lat="53.516897" lon="157.601189"/>
+   <trkpt lat="53.531363" lon="157.60734"/>
+   <trkpt lat="53.533198" lon="157.608247"/>
+   <trkpt lat="53.533478" lon="157.608386"/>
+   <trkpt lat="53.54186" lon="157.612534"/>
+   <trkpt lat="53.54186" lon="157.612534"/>
+   <trkpt lat="53.552897" lon="157.617996"/>
+   <trkpt lat="53.585235" lon="157.63401"/>
+  </trkseg>
+ </trk>
+</gpx>
